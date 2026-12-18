@@ -1,0 +1,11 @@
+{
+  "trace": "unauthorized_review_rejection",
+  "case_id": "BFS-FRD-1001",
+  "scenario": "Customer role attempted a review disposition.",
+  "response_status_code": 403,
+  "response_body": {
+    "detail": "Insufficient role"
+  },
+  "case_status_after": "pending_human_review",
+  "gate_still_armed": true
+}

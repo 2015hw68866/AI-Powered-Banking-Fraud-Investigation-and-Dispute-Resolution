@@ -1,0 +1,124 @@
+{
+  "trace": "google_adk_reference_twin_investigation",
+  "case_id": "BFS-FRD-9001",
+  "note": "Twin of BFS-FRD-1001 (identical synthetic fields); one investigation per case is enforced.",
+  "runtime": "google_adk",
+  "start_response": {
+    "case_id": "BFS-FRD-9001",
+    "runtime": "google_adk",
+    "workflow_status": "pending_human_review",
+    "review_required": true,
+    "review_priority": "high",
+    "error_details": null,
+    "audit_event_ids": [
+      "7fa6cb6d-9a28-4a04-9bee-c24e0bea5ba7",
+      "048b8993-4ca3-4bff-8a90-c10edf8ca47d",
+      "61a1ba28-ebc1-4904-b01f-2409192f8fd1",
+      "8cd921ac-861d-462f-8ed1-7785205c9af3",
+      "9cc04cb4-18e5-49c8-8570-8b18b2d3fcd6",
+      "c18936b6-9c8f-48b9-8b6b-d31519833d06",
+      "c2cfdf2d-651d-4ff8-a704-00431ba66b9b",
+      "b9f484f2-2688-42fc-8b80-83dd6a53082e",
+      "318c2759-13b0-4caa-ba63-4e2842fd3ae1"
+    ],
+    "created_at": "2026-12-18T10:12:26.658743",
+    "updated_at": "2026-12-18T10:12:27.291750"
+  },
+  "agents_executed": [
+    "complaint_intake",
+    "transaction_evidence",
+    "device_evidence",
+    "customer_history",
+    "risk_indicators",
+    "policy_retrieval",
+    "reporting",
+    "human_review_gate"
+  ],
+  "evidence_ids": [
+    "EVD-TXN-BFS-FRD-9001",
+    "EVD-DEV-BFS-FRD-9001",
+    "EVD-HIST-BFS-FRD-9001",
+    "EVD-RISK-BFS-FRD-9001"
+  ],
+  "observed_indicators": [
+    "location_mismatch",
+    "unrecognized_device",
+    "authentication_not_confirmed"
+  ],
+  "policy_citations": [
+    "policies:POL-001@1.0#POL-001-S1",
+    "policies:POL-002@1.0#POL-002-S1"
+  ],
+  "review_priority": "high",
+  "recommended_route": "senior_analyst_review",
+  "workflow_status": "pending_human_review",
+  "review_required": true,
+  "audit_events": [
+    {
+      "event_id": "34cd10cf-7ea2-4299-b245-4c9fe69d68a2",
+      "event_type": "case_created",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:26.642631"
+    },
+    {
+      "event_id": "a8453d5f-6126-4bf7-ab7f-4c5baee3415f",
+      "event_type": "investigation_started",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:26.664652"
+    },
+    {
+      "event_id": "7fa6cb6d-9a28-4a04-9bee-c24e0bea5ba7",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.134675"
+    },
+    {
+      "event_id": "048b8993-4ca3-4bff-8a90-c10edf8ca47d",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.144502"
+    },
+    {
+      "event_id": "61a1ba28-ebc1-4904-b01f-2409192f8fd1",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.152967"
+    },
+    {
+      "event_id": "8cd921ac-861d-462f-8ed1-7785205c9af3",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.166483"
+    },
+    {
+      "event_id": "9cc04cb4-18e5-49c8-8570-8b18b2d3fcd6",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.175752"
+    },
+    {
+      "event_id": "c18936b6-9c8f-48b9-8b6b-d31519833d06",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.255339"
+    },
+    {
+      "event_id": "c2cfdf2d-651d-4ff8-a704-00431ba66b9b",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.263823"
+    },
+    {
+      "event_id": "b9f484f2-2688-42fc-8b80-83dd6a53082e",
+      "event_type": "review_gate_armed",
+      "actor_id": "google-adk-workflow",
+      "timestamp": "2026-12-18T10:12:27.274358"
+    },
+    {
+      "event_id": "318c2759-13b0-4caa-ba63-4e2842fd3ae1",
+      "event_type": "investigation_node",
+      "actor_id": "admin_root",
+      "timestamp": "2026-12-18T10:12:27.282616"
+    }
+  ]
+}

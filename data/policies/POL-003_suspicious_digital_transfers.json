@@ -1,0 +1,18 @@
+{
+  "document_id": "POL-003",
+  "document_title": "Reviewing Suspicious Digital Transfers",
+  "version": "1.0",
+  "disclaimer": "FINTRUST TRAINING POLICY - fictional educational content. Not an RBI rule, regulation, or a real FinTrust Bank operational policy.",
+  "sections": [
+    {
+      "section_id": "POL-003-S1",
+      "section_title": "Risk Signals",
+      "policy_text": "This fictional training policy lists example signals for reviewing digital transfers: unusual amount for the customer, first-time beneficiary, customer/transaction location mismatch, unrecognized device, and incomplete authentication. Signals are inputs to human judgment and are not, individually or together, proof of fraud."
+    },
+    {
+      "section_id": "POL-003-S2",
+      "section_title": "Escalation Path",
+      "policy_text": "For training purposes, cases with multiple risk signals or missing key evidence are escalated to a senior human reviewer. Automated tooling must not block transfers, freeze accounts, or close cases; it may only summarize findings and suggest review priority."
+    }
+  ]
+}

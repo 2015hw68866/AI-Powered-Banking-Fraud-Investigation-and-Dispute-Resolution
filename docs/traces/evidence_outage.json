@@ -1,0 +1,44 @@
+{
+  "trace": "evidence_tool_outage",
+  "case_id": "BFS-FRD-1001",
+  "runtime": "langgraph",
+  "scenario": "device_service.get_device_evidence raised RuntimeError mid-run.",
+  "start_response": {
+    "case_id": "BFS-FRD-1001",
+    "runtime": "langgraph",
+    "workflow_status": "failed",
+    "review_required": false,
+    "review_priority": null,
+    "error_details": "device_evidence: simulated device service outage",
+    "audit_event_ids": [
+      "c0e0a9bc-f7fa-4d3d-9404-3c17930fb80b",
+      "124bad75-4c3f-4ee2-b396-0ef86438be56"
+    ],
+    "created_at": "2026-12-18T10:12:27.690276",
+    "updated_at": "2026-12-18T10:12:27.833127"
+  },
+  "nodes_completed_before_failure": [
+    "complaint_intake",
+    "transaction_evidence"
+  ],
+  "workflow_status": "failed",
+  "error_details": "device_evidence: simulated device service outage",
+  "audit_events": [
+    {
+      "event_id": "a9bbed7c-e9c0-4ba2-8c52-a379ff76d598",
+      "event_type": "case_created"
+    },
+    {
+      "event_id": "2d00a4fe-9fa3-4513-ac42-06a0a7e5967d",
+      "event_type": "investigation_started"
+    },
+    {
+      "event_id": "c0e0a9bc-f7fa-4d3d-9404-3c17930fb80b",
+      "event_type": "investigation_node"
+    },
+    {
+      "event_id": "124bad75-4c3f-4ee2-b396-0ef86438be56",
+      "event_type": "investigation_node"
+    }
+  ]
+}

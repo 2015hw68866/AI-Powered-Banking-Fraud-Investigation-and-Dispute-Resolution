@@ -1,0 +1,12 @@
+{
+  "trace": "missing_policy_abstention",
+  "case_id": "BFS-FRD-1001",
+  "runtime": "langgraph",
+  "scenario": "Policy index directory empty/missing \u2014 retrieval must abstain, not fabricate.",
+  "workflow_status": "pending_human_review",
+  "policy_citations": [],
+  "missing_evidence": [
+    "policy:policy_index_missing"
+  ],
+  "abstention": true
+}

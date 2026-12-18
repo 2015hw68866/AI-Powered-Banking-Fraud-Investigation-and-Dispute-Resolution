@@ -1,0 +1,18 @@
+{
+  "document_id": "POL-002",
+  "document_title": "Duplicate Payment Disputes",
+  "version": "1.0",
+  "disclaimer": "FINTRUST TRAINING POLICY - fictional educational content. Not an RBI rule, regulation, or a real FinTrust Bank operational policy.",
+  "sections": [
+    {
+      "section_id": "POL-002-S1",
+      "section_title": "Identifying Duplicate Charges",
+      "policy_text": "This fictional training policy treats a duplicate payment dispute as a claim that the same purchase was charged more than once. Analysts are trained to look for matching amounts, identical merchants, and closely spaced timestamps before considering a claim further. Repeated identical charges alone do not confirm a duplicate."
+    },
+    {
+      "section_id": "POL-002-S2",
+      "section_title": "Customer Communication",
+      "policy_text": "For training purposes, analysts confirm with the customer how many times they intended to pay and request receipts where available. Any provisional credit, communication, or resolution step in a real scenario requires human approval; nothing in this fictional policy authorizes automated action."
+    }
+  ]
+}

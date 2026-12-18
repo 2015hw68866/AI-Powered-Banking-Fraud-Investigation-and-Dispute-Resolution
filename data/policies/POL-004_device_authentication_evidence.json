@@ -1,0 +1,18 @@
+{
+  "document_id": "POL-004",
+  "document_title": "Device and Authentication Evidence",
+  "version": "1.0",
+  "disclaimer": "FINTRUST TRAINING POLICY - fictional educational content. Not an RBI rule, regulation, or a real FinTrust Bank operational policy.",
+  "sections": [
+    {
+      "section_id": "POL-004-S1",
+      "section_title": "Device Recognition",
+      "policy_text": "This fictional training policy explains that a device not previously associated with a customer is a review signal, not an indicator of guilt. Customers legitimately use new devices. Analysts should weigh device recognition alongside authentication results and other evidence rather than treating it as decisive."
+    },
+    {
+      "section_id": "POL-004-S2",
+      "section_title": "Authentication Outcomes",
+      "policy_text": "For training purposes, an authentication status of confirmed, not_confirmed, or unknown is recorded as evidence. Unconfirmed or missing authentication evidence should be flagged for follow-up and treated as a gap in the evidence record, never as automatic proof that the transaction was fraudulent."
+    }
+  ]
+}

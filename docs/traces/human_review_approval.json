@@ -1,0 +1,46 @@
+{
+  "trace": "human_review_approval",
+  "case_id": "BFS-FRD-1001",
+  "runtime": "langgraph",
+  "review_request": {
+    "decision": "approve_route",
+    "rationale": "[analyst-supplied rationale, required]",
+    "analyst_identity": "server-side auth context (analyst_neha) \u2014 never client-supplied"
+  },
+  "review_response": {
+    "case_id": "BFS-FRD-1001",
+    "runtime": "langgraph",
+    "workflow_status": "completed",
+    "review_required": false,
+    "review_priority": "high",
+    "error_details": null,
+    "audit_event_ids": [
+      "f2f25249-9f90-4062-aba5-a136de4c2b05",
+      "46843da7-b127-4ac6-ad61-b17d32ea4cb5",
+      "f934386b-53a3-4557-a6dd-8327288aa774",
+      "3b7d3018-35ad-4818-97a9-8b4666a77965",
+      "90fc24aa-9d37-4991-b5c3-f01af1851762",
+      "d6b1f60d-d6c8-46e9-baec-6132c8a1f713",
+      "2fc9fc03-7e75-442a-8b8d-65190833bcf5",
+      "f5e65d8c-f7b1-4730-bced-3b78906143ad",
+      "dc3bf275-4754-476e-8861-c247cb29705d"
+    ],
+    "created_at": "2026-12-18T10:12:27.954661",
+    "updated_at": "2026-12-18T10:12:28.198818"
+  },
+  "case_status_after": "closed",
+  "audit_events": [
+    {
+      "event_id": "f5e65d8c-f7b1-4730-bced-3b78906143ad",
+      "event_type": "review_decision",
+      "actor_id": "analyst_neha",
+      "timestamp": "2026-12-18T10:12:28.180506"
+    },
+    {
+      "event_id": "dc3bf275-4754-476e-8861-c247cb29705d",
+      "event_type": "status_changed",
+      "actor_id": "analyst_neha",
+      "timestamp": "2026-12-18T10:12:28.181452"
+    }
+  ]
+}

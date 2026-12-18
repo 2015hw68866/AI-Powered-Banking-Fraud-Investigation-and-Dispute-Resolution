@@ -1,0 +1,23 @@
+{
+  "document_id": "POL-001",
+  "document_title": "Handling Unauthorized Card Payment Disputes",
+  "version": "1.0",
+  "disclaimer": "FINTRUST TRAINING POLICY - fictional educational content. Not an RBI rule, regulation, or a real FinTrust Bank operational policy.",
+  "sections": [
+    {
+      "section_id": "POL-001-S1",
+      "section_title": "Scope and Definitions",
+      "policy_text": "This fictional training policy describes how analysts review disputes where a customer states they did not authorize a card payment. An unauthorized transaction allegation means the customer claims no involvement in initiating or approving the payment. This policy is illustrative training material only and does not describe real regulatory obligations."
+    },
+    {
+      "section_id": "POL-001-S2",
+      "section_title": "Evidence Review Steps",
+      "policy_text": "For training purposes, analysts compare the customer's reported location with the transaction location, check whether the device used was recognized, and review whether authentication was confirmed. Location mismatch, unrecognized devices, and missing authentication are signals for further review; none of them alone establishes that fraud occurred."
+    },
+    {
+      "section_id": "POL-001-S3",
+      "section_title": "Outcome Handling",
+      "policy_text": "This fictional policy requires that liability and refund decisions for unauthorized payment disputes are always made by a human reviewer. Automated systems may gather and summarize evidence but must not approve refunds, deny claims, or mark a transaction as fraudulent."
+    }
+  ]
+}
